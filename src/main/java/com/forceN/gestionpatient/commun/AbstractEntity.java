@@ -34,4 +34,7 @@ public abstract class AbstractEntity implements Serializable {
     @Column(name = "lastModifiedDate", nullable = false)
     @JsonIgnore
     private Instant lastModifiedDate;
+
+
+
 }

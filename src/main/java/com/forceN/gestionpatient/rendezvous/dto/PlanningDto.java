@@ -18,4 +18,6 @@ public class PlanningDto {
 
     // ajouterCreneau / supprimerCreneau retirés : ils modifiaient des entités, ce travail revient au service.
     private List<CreneauDto> creneaux = new ArrayList<>();
+
+
 }

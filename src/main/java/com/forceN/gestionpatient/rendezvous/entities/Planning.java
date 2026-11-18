@@ -33,8 +33,15 @@ public class Planning extends AbstractEntity {
     private List<Creneau> creneaux = new ArrayList<>();
 
     public void ajouterCreneau(Creneau creneau) {
-        creneaux.add(creneau);
-        creneau.setPlanning(this);
+      if(!creneaux.contains(creneau)){
+          creneaux.add(creneau);
+          creneau.setPlanning(this);
+
+      } else {
+
+          System.out.println("Le créneau existe déjà");
+      }
+
     }
 
     public void supprimerCreneau(Creneau creneau) {
