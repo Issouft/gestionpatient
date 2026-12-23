@@ -59,7 +59,7 @@ com.forceN.gestionpatient
 │   ├── service
 │   └── repository
 │
-├── rendezvous                      ← Partie 2
+├── rendezvous                      ← Partie 2  Prudence KANVI
 │   ├── entities : Planning, Creneau, RendezVous, Notification
 │   ├── dto      : PlanningDto, CreneauDto, RendezVousDto, NotificationDto
 │   ├── enums    : StatutRendezVous, TypeNotification
